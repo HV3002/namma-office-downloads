@@ -3,7 +3,7 @@ NAMMA OFFICE LICENCE TERMS
 These terms are between you and Namma Office (the seller). Please read them. By installing or using Namma Office you agree to them.
 
 1. What you get
-Namma Office is Namma Sheet, Namma Write, Namma PDF and the Namma Office home window. You may install it and use it on one computer for each licence you buy.
+Namma Office is Namma Sheet, Namma Write, Namma PDF, Namma Slides, Namma Keyboard and the Namma Office home window. You may install it and use it on one computer for each licence you buy.
 
 2. Free trial
 The trial works for 7 days from the first time you open any Namma Office program. After that, the programs ask for a licence key. Your files stay yours and you can still open them with other programs.
@@ -21,10 +21,34 @@ You may not resell Namma Office, remove these terms, or try to get around the tr
 Namma Office is built on open source software. Those parts are under their own licences (MIT, Apache 2.0, SIL Open Font License and others), listed in the THIRD_PARTY folder where Namma Office is installed. Nothing in these terms limits your rights under those licences.
 
 7. Your privacy
-Namma Office does not upload your documents. It keeps a log of what the programs do (buttons, commands, errors; never the text you type) on your computer only, so that we can find a bug when you report one. It is sent to us only when you choose "Report a problem" and send the email yourself. Namma Office checks the internet for updates; you can turn that off.
+Your documents stay on your computer. Namma Office never sends us your documents, their names or what you type, and it works without the internet.
 
-8. No warranty
+Looking after your licence. When it is connected to the internet, Namma Office checks in with our server every few hours. It sends the Machine ID, the name on the licence, the Namma Office version, the licence, update and add-on status, whether you share usage data, the Windows version, and the processor type and number of cores. We need this to run your licence, trial and updates.
+
+Messages. What you write in "Buy the full version" and "Report a problem" (your name, company, phone, email and message) is sent to us so that we can answer you.
+
+Activity log. Namma Office keeps a log of what the programs do (buttons, commands, errors; never the text you type) on your computer. The log itself is sent to us only when you choose "Report a problem" and press Send, or when we ask for it and you answer Yes.
+
+Updates install by themselves; you can turn that off. We may still send an update made for your computer, for example to fix a problem you reported.
+
+8. Usage and crash data
+We ask you once whether we may collect usage and crash data. It is collected only if you say yes, and Namma Office works the same if you say no.
+
+What we collect: for each program and day, how often and how long it was used, which commands and how many of each were used, how many keys were typed (only the count) and how many of them in Kannada, slow moments, and errors and crashes with the actions just before them (commands, keyboard shortcuts and kinds of buttons). It is stored with your Machine ID, so we can tell which computer had a problem.
+
+What we never collect: your documents, their names, what you type, passwords, or what you do in other programs. File names, folders, text in quotation marks, and the names of your computer and Windows account are removed from error messages before they are sent.
+
+Why: to improve Namma Office, and to find and fix crashes and errors. We do not use it for advertising and we do not sell it.
+
+Changing your mind: open the Namma Office menu, choose "Privacy and usage data", and turn it off. Nothing more is sent from then on.
+
+9. How long we keep it, and your rights
+Usage and crash data is deleted after 12 months. Logs and problem report files are deleted after 30 days. Licence details and messages are kept while we look after your licence. Our server and database are run for us by Cloudflare; we do not give your data to anyone else unless the law requires it.
+
+You can ask what we have about you, have it corrected or deleted, take back your permission, or make a complaint. Write to the address below with your Machine ID (Namma Office menu, About).
+
+10. No warranty
 We work hard to make Namma Office reliable, but it is provided as it is. Keep copies of important files. As far as the law allows, the seller is not liable for lost data or lost profit; our total liability is limited to the price you paid.
 
-9. Contact
+11. Contact
 nammaoffice.ka@gmail.com
